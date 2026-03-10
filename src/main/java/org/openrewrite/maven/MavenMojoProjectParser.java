@@ -250,7 +250,7 @@ public class MavenMojoProjectParser {
 
         if (repository != null) {
             String repoRelativePath = separatorsToUnix(path.toString());
-            if (repoRelativePath.isEmpty() && "/".equals(repoRelativePath)) {
+            if (repoRelativePath.isEmpty() || "/".equals(repoRelativePath)) {
                 return false;
             }
 
